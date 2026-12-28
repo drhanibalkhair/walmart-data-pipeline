@@ -1,0 +1,34 @@
+version: 2
+
+sources:
+  - name: walmart_raw
+    database: WALMART_DB
+    schema: RAW
+    tables:
+      - name: RAW_WALMART_STORE_DIM
+        columns:
+          - name: Store
+            tests:
+              - not_null
+              - unique
+
+      - name: RAW_WALMART_DEPT_DIM
+        columns:
+          - name: Store
+            tests:
+              - not_null
+          - name: Dept
+            tests:
+              - not_null
+          - name: Date
+            tests:
+              - not_null
+
+      - name: RAW_WALMART_FACT
+        columns:
+          - name: Store
+            tests:
+              - not_null
+          - name: Date
+            tests:
+              - not_null
