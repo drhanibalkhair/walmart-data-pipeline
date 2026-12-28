@@ -1,2 +1,5 @@
+# Credentials & secrets
 aws_credentials.yml
+
+# Raw data files (if too large or private)
 *.csv
